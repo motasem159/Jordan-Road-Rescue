@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Apply Now | Careers at Roadside Jordan</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+  <!-- Header -->
+  <header class="bg-blue-700 text-white p-6 text-center shadow-md">
+    <h1 class="text-3xl font-bold">Join Our Team</h1>
+    <p class="text-md mt-2">Apply now and be part of Jordan's leading roadside service provider</p>
+  </header>
+
+  <!-- Application Form -->
+  <main class="max-w-3xl mx-auto mt-10 bg-white shadow-md rounded-lg p-8">
+    <h2 class="text-2xl font-semibold mb-6 text-center">Job Application Form</h2>
+
+    <form id="jobForm" class="space-y-6" action="submit_application.php" method="POST" enctype="multipart/form-data">
+      <!-- Full Name -->
+      <div>
+        <label class="block font-medium mb-1">Full Name</label>
+        <input type="text" name="name"  pattern="[A-Za-z\s]+" title="Only letters are allowed" required required class="w-full border border-gray-300 rounded-md px-4 py-2" placeholder="Your Full Name">
+      </div>
+
+      <!-- Email -->
+      <div>
+        <label class="block font-medium mb-1">Email Address</label>
+        <input type="email" name="email" required class="w-full border border-gray-300 rounded-md px-4 py-2" placeholder="you@example.com">
+      </div>
+
+      <!-- Phone -->
+      <div>
+        <label class="block font-medium mb-1">Phone Number</label>
+        <input type="tel" name="phone" required class="w-full border border-gray-300 rounded-md px-4 py-2" placeholder="+962 79 000 0000">
+      </div>
+
+      <!-- Position -->
+      <div>
+        <label class="block font-medium mb-1">Position Applying For</label>
+        <select name="position" required class="w-full border border-gray-300 rounded-md px-4 py-2">
+          <option value="">-- Select Position --</option>
+          <option value="driver">Tow Truck Driver</option>
+          <option value="mechanic">Roadside Mechanic</option>
+          <option value="customer_service">Customer Service</option>
+          <option value="dispatcher">Dispatcher</option>
+          <option value="admin">Administrative Assistant</option>
+        </select>
+      </div>
+
+      <!-- CV Upload -->
+      <div>
+        <label class="block font-medium mb-1">Upload Your CV (PDF/DOC)</label>
+        <input type="file" name="cv" accept=".pdf,.doc,.docx" required class="w-full border border-gray-300 rounded-md px-4 py-2">
+      </div>
+
+      <!-- Submit Button -->
+      <div class="text-center mt-6">
+        <button type="submit" class="bg-blue-600 text-white px-6 py-3 rounded-md text-lg font-semibold hover:bg-blue-700 transition duration-300">
+          <i class="fas fa-paper-plane mr-2"></i> Submit Application
+        </button>
+      </div>
+    </form>
+  </main>
+
+  <!-- Footer -->
+  <footer class="text-center text-sm text-gray-600 mt-12 mb-4">
+    &copy; 2025 Roadside Jordan. All rights reserved.
+  </footer>
+
+</body>
+</html>

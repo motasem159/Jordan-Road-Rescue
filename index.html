@@ -1,0 +1,961 @@
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jordan Road Rescue - 24/7 Vehicle Recovery Services</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .hero-bg {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1601584115197-04e5e6e2f1e0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        
+        .testimonial-card {
+            transition: all 0.3s ease;
+        }
+        
+        .testimonial-card:hover {
+            transform: scale(1.03);
+        }
+        
+        .contact-input:focus {
+            outline: none;
+            box-shadow: 0 0 0 2px #3b82f6;
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-50">
+    <!-- Header/Navigation -->
+     <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center">
+                    <i class="fas fa-car-crash text-blue-600 text-3xl mr-2"></i>
+                    <a href="#" class="text-2xl font-bold text-blue-600">Jordan Road Rescue</a>
+                </div>
+                
+                <div class="hidden md:flex space-x-8">
+                    <a href="#about" class="text-gray-700 hover:text-blue-600 font-medium">About Us</a>
+                    <a href="#services" class="text-gray-700 hover:text-blue-600 font-medium">Services</a>
+                    <a href="#clients" class="text-gray-700 hover:text-blue-600 font-medium">Clients</a>
+                    <a href="#careers" class="text-gray-700 hover:text-blue-600 font-medium">Careers</a>
+                    <a href="#contact" class="text-gray-700 hover:text-blue-600 font-medium">Contact Us</a>
+                </div>
+                
+                <div class="flex items-center space-x-4">
+                    <a href="login.html" class="text-gray-700 hover:text-blue-600 font-medium hidden md:block">Log In</a>
+                    <a href="signup.html" class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-md font-medium transition duration-300">Sign Up</a>
+                    <button class="md:hidden text-gray-700 focus:outline-none">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Mobile Menu -->
+            <div class="md:hidden hidden mt-4 pb-2" id="mobileMenu">
+                <a href="#about" class="block py-2 text-gray-700 hover:text-blue-600">About Us</a>
+                <a href="#services" class="block py-2 text-gray-700 hover:text-blue-600">Services</a>
+                <a href="#clients" class="block py-2 text-gray-700 hover:text-blue-600">Clients</a>
+                <a href="#careers" class="block py-2 text-gray-700 hover:text-blue-600">Careers</a>
+                <a href="#contact" class="block py-2 text-gray-700 hover:text-blue-600">Contact Us</a>
+                <a href="#" class="block py-2 text-gray-700 hover:text-blue-600">Log In</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+<section class="text-white py-20 md:py-32 bg-[url('bg.jpg')] bg-cover bg-center">
+    <div class="container mx-auto px-4 text-center bg-black bg-opacity-50 py-10 rounded">
+        <h1 class="text-4xl md:text-6xl font-bold mb-6">24/7 Roadside Assistance in Jordan</h1>
+        <p class="text-xl md:text-2xl mb-10 max-w-3xl mx-auto">
+            Fast, reliable vehicle recovery services when you need them most. We're with you on every Jordanian road.
+        </p>
+        <div class="flex flex-col md:flex-row justify-center space-y-4 md:space-y-0 md:space-x-6">
+            <a href="whatsapp://send?phone=962798337194" class="bg-blue-600 hover:bg-blue-700 text-white px-8 py-4 rounded-md font-bold text-lg transition duration-300 flex items-center justify-center">
+                <i class="fas fa-phone-alt mr-3"></i> Call Now: +962 79 833 7194
+            </a>
+            <a href="#services" class="bg-white hover:bg-gray-100 text-blue-600 px-8 py-4 rounded-md font-bold text-lg transition duration-300 flex items-center justify-center">
+                <i class="fas fa-tools mr-3"></i> Our Services
+            </a>
+        </div>
+    </div>
+</section>
+
+
+    <!-- About Us Section -->
+    <section id="about" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">About Jordan Road Rescue</h2>
+                <div class="w-20 h-1 bg-blue-600 mx-auto"></div>
+            </div>
+            
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-8 md:mb-0 md:pr-10">
+                    <img src="truck2.jpg" alt="Recovery Team" class="rounded-lg shadow-xl w-full">
+                </div>
+                
+                <div class="md:w-1/2">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">Trusted Roadside Assistance Since 2010</h3>
+                    <p class="text-gray-600 mb-6">Jordan Road Rescue has been providing professional vehicle recovery services across Jordan for over a decade. Our team of certified technicians is available 24/7 to assist you with any roadside emergency.</p>
+                    
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <div class="bg-blue-100 p-2 rounded-full mr-4">
+                                <i class="fas fa-check-circle text-blue-600"></i>
+                            </div>
+                            <p class="text-gray-700">Over 50,000 successful recovery operations</p>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-blue-100 p-2 rounded-full mr-4">
+                                <i class="fas fa-check-circle text-blue-600"></i>
+                            </div>
+                            <p class="text-gray-700">Network of service centers across all major cities</p>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-blue-100 p-2 rounded-full mr-4">
+                                <i class="fas fa-check-circle text-blue-600"></i>
+                            </div>
+                            <p class="text-gray-700">Certified and experienced recovery specialists</p>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-blue-100 p-2 rounded-full mr-4">
+                                <i class="fas fa-check-circle text-blue-600"></i>
+                            </div>
+                            <p class="text-gray-700">State-of-the-art recovery equipment</p>
+                        </div>
+                    </div>
+                    
+                    <a href="#contact" class="inline-block mt-8 bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-md font-medium transition duration-300">
+                        Contact Our Team
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-16 bg-gray-100">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Our Services</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Comprehensive roadside assistance solutions tailored for Jordan's diverse road conditions</p>
+                <div class="w-20 h-1 bg-blue-600 mx-auto mt-4"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+               <!-- Service Card 1 -->
+<div class="bg-white rounded-lg shadow-md p-6 service-card transition duration-300">
+    <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mb-4">
+        <i class="fas fa-truck-pickup text-blue-600 text-2xl"></i>
+    </div>
+    <h3 class="text-xl font-bold text-gray-800 mb-3">Vehicle Recovery</h3>
+    <p class="text-gray-600 mb-4">Professional towing services for all vehicle types, from compact cars to heavy trucks, across Jordan.</p>
+    <a href="booking.html" class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-md font-semibold inline-flex items-center transition duration-300">
+    <i class="fas fa-calendar-check mr-2"></i> Book Now
+</a>
+</div>
+
+                
+                <!-- Service Card 2 -->
+                <div class="bg-white rounded-lg shadow-md p-6 service-card transition duration-300">
+                    <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mb-4">
+                        <i class="fas fa-car-battery text-blue-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Jump Start Service</h3>
+                    <p class="text-gray-600 mb-4">Quick battery jump-start service to get you back on the road when your vehicle won't start.</p>
+                  <a href="booking.html" class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-md font-semibold inline-flex items-center transition duration-300">
+    <i class="fas fa-calendar-check mr-2"></i> Book Now
+</a>
+                </div>
+                
+                <!-- Service Card 3 -->
+                <div class="bg-white rounded-lg shadow-md p-6 service-card transition duration-300">
+                    <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mb-4">
+                        <i class="fas fa-gas-pump text-blue-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Fuel Delivery</h3>
+                    <p class="text-gray-600 mb-4">Emergency fuel delivery when you run out of gas, available 24/7 throughout Jordan.</p>
+                    <a href="booking.html" class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-md font-semibold inline-flex items-center transition duration-300">
+    <i class="fas fa-calendar-check mr-2"></i> Book Now
+</a>
+                </div>
+                
+                <!-- Service Card 4 -->
+               <div class="bg-white rounded-lg shadow-md p-6 service-card transition duration-300">
+    <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mb-4">
+        <i class="fas fa-car text-blue-600 text-2xl"></i>
+    </div>
+    <h3 class="text-xl font-bold text-gray-800 mb-3">Tire Change</h3>
+    <p class="text-gray-600 mb-4">Professional tire changing service for flats and blowouts, with spare tire installation if needed.</p>
+    <a href="booking.html" class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-md font-semibold inline-flex items-center transition duration-300">
+    <i class="fas fa-calendar-check mr-2"></i> Book Now
+</a>
+</div>
+
+                
+                <!-- Service Card 5 -->
+                <div class="bg-white rounded-lg shadow-md p-6 service-card transition duration-300">
+                    <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mb-4">
+                        <i class="fas fa-key text-blue-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Lockout Service</h3>
+                    <p class="text-gray-600 mb-4">Professional vehicle lockout assistance when you're locked out of your car, with no damage to your vehicle.</p>
+                    <a href="#" class="text-blue-600 font-medium flex items-center">
+                        Learn More <i class="fas fa-arrow-right ml-2"></i>
+                    </a><a href="booking.html" class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-md font-semibold inline-flex items-center transition duration-300">
+    <i class="fas fa-calendar-check mr-2"></i> Book Now
+</a>
+                </div>
+                
+                <!-- Service Card 6 -->
+                <div class="bg-white rounded-lg shadow-md p-6 service-card transition duration-300">
+                    <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mb-4">
+                        <i class="fas fa-wrench text-blue-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Minor Mechanical Repairs</h3>
+                    <p class="text-gray-600 mb-4">On-site minor mechanical repairs to get your vehicle running when possible, saving you a tow.</p>
+                    <a href="booking.html" class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-md font-semibold inline-flex items-center transition duration-300">
+    <i class="fas fa-calendar-check mr-2"></i> Book Now
+</a>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="#services" class="inline-block bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 rounded-md font-medium text-lg transition duration-300">
+                    View All Services
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+
+
+<!-- Get a Quote Section -->
+<section id="quote-section" style="margin: 50px 0;">
+  <div class="header-section text-center">
+    <h1 style="font-size: 2.5em; font-weight: bold; color: #222;">Get a Quote!</h1>
+    <p style="font-size: 1.3em; color: #444; margin-top: 10px;">
+      Enter Pick-up and Drop-off Locations to get an estimated cost.
+    </p>
+    <hr class="bottom-line" style="margin: 15px auto; width: 60%;">
+  </div>
+
+  <!-- Google Map -->
+  <div id="map" style="height: 400px; width: 100%; margin-top: 20px;"></div>
+
+  <!-- Input Section -->
+  <div style="margin-top: 20px; text-align: center;">
+    <div style="position: relative; display: inline-block; width: 40%; margin: 5px;">
+      <input
+        type="text"
+        id="pickup"
+        placeholder="Enter Pick-up Location"
+        style="width: 100%; padding-right: 40px; padding: 10px; font-size: 1em;"
+      />
+      <span
+        id="current-location"
+        style="
+          position: absolute;
+          top: 50%;
+          right: 10px;
+          transform: translateY(-50%);
+          cursor: pointer;
+          font-size: 1.3em;
+          color: #3b82f6;
+        "
+        title="Use Current Location"
+      >
+        📍
+      </span>
+    </div>
+
+    <input
+      type="text"
+      id="dropoff"
+      placeholder="Enter Drop-off Location"
+      style="padding: 10px; width: 40%; margin: 5px; font-size: 1em;"
+    />
+
+    <button
+      id="calculate"
+      style="
+        padding: 10px 20px;
+        background-color: #3b82f6;
+        color: white;
+        border: none;
+        cursor: pointer;
+        font-size: 1.1em;
+        border-radius: 5px;
+      "
+    >
+      Calculate
+    </button>
+  </div>
+
+  <!-- Results -->
+  <div id="result" style="margin-top: 20px; text-align: center; font-size: 1.2em;">
+    <p>Distance: <span id="distance">-</span></p>
+    <p>Duration: <span id="duration">-</span></p>
+    <p>Estimated Cost: <span id="cost">-</span></p>
+  </div>
+</section>
+
+<!-- Google Maps API -->
+  <script src="quote.js"></script>
+<script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyANd4ADUVrOU10pnstyiw988Rtd7SsMaPk&libraries=places&callback=initMap" async defer></script>
+
+
+<script src="quote.js"></script>
+
+
+
+
+
+    <!-- Clients Section -->
+    <section id="clients" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Our Clients</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Trusted by individuals and businesses across Jordan</p>
+                <div class="w-20 h-1 bg-blue-600 mx-auto mt-4"></div>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 mb-16">
+                <div class="bg-gray-100 p-6 rounded-lg flex items-center justify-center">
+    <a href="https://www.arabbank.ae/">
+        <img src="arabbank.png" alt="Client Logo" class="max-w-full max-h-full opacity-70 hover:opacity-100 transition duration-300">
+    </a>
+</div>
+                <div class="bg-gray-100 p-6 rounded-lg flex items-center justify-center">
+    <a href="https://www.bankaletihad.com/ar/">
+        <img src="bank11.webp" alt="Client Logo" class="max-w-full max-h-full opacity-70 hover:opacity-100 transition duration-300">
+    </a>
+</div>
+                <div class="bg-gray-100 p-6 rounded-lg flex items-center justify-center">
+    <a href="https://bankofjordan.com/ar">
+        <img src="jordan12.png" alt="Client Logo" class="max-w-full max-h-full opacity-70 hover:opacity-100 transition duration-300">
+    </a>
+</div>
+                <div class="bg-gray-100 p-6 rounded-lg flex items-center justify-center">
+    <a href="https://www.safwabank.com/ar/">
+        <img src="bank33.webp" alt="Client Logo" class="max-w-full max-h-full opacity-70 hover:opacity-100 transition duration-300">
+    </a>
+</div>
+            </div>
+            
+            <div class="text-center">
+                <h3 class="text-2xl font-bold text-gray-800 mb-8">What Our Clients Say</h3>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Testimonial 1 -->
+                    <div class="bg-gray-50 p-6 rounded-lg testimonial-card shadow-md">
+                        <div class="flex items-center mb-4">
+                            <div class="w-12 h-12 rounded-full bg-blue-100 flex items-center justify-center mr-4">
+                                <i class="fas fa-user text-blue-600 text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-800">Ahmed Al-Masri</h4>
+                                <p class="text-gray-600 text-sm">Amman</p>
+                            </div>
+                        </div>
+                        <p class="text-gray-700 mb-4">"When my car broke down in the middle of the desert highway, Jordan Road Rescue arrived within 45 minutes and got me to safety. Professional service that saved my vacation!"</p>
+                        <div class="flex text-yellow-400">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    
+                    <!-- Testimonial 2 -->
+                    <div class="bg-gray-50 p-6 rounded-lg testimonial-card shadow-md">
+                        <div class="flex items-center mb-4">
+                            <div class="w-12 h-12 rounded-full bg-blue-100 flex items-center justify-center mr-4">
+                                <i class="fas fa-user text-blue-600 text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-800">Lina Haddad</h4>
+                                <p class="text-gray-600 text-sm">Aqaba</p>
+                            </div>
+                        </div>
+                        <p class="text-gray-700 mb-4">"As a business owner with a fleet of delivery vehicles, Jordan Road Rescue has been our go-to recovery service for years. Their response time is unmatched in Jordan."</p>
+                        <div class="flex text-yellow-400">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                    </div>
+                    
+                    <!-- Testimonial 3 -->
+                    <div class="bg-gray-50 p-6 rounded-lg testimonial-card shadow-md">
+                        <div class="flex items-center mb-4">
+                            <div class="w-12 h-12 rounded-full bg-blue-100 flex items-center justify-center mr-4">
+                                <i class="fas fa-user text-blue-600 text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-800">Yousef Al-Khaldi</h4>
+                                <p class="text-gray-600 text-sm">Irbid</p>
+                            </div>
+                        </div>
+                        <p class="text-gray-700 mb-4">"Locked my keys in the car at midnight in a remote area. The technician arrived quickly and got me back in without damaging my car. Highly recommended!"</p>
+                        <div class="flex text-yellow-400">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Careers Section -->
+    <section id="careers" class="py-16 bg-gray-100">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Careers</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Join our team of professional recovery specialists</p>
+                <div class="w-20 h-1 bg-blue-600 mx-auto mt-4"></div>
+            </div>
+            
+            <div class="max-w-4xl mx-auto bg-white rounded-lg shadow-md overflow-hidden">
+                <div class="md:flex">
+                    <div class="md:w-1/2 bg-blue-600 text-white p-8 flex flex-col justify-center">
+                        <h3 class="text-2xl font-bold mb-4">Why Work With Us?</h3>
+                        <ul class="space-y-4">
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle mr-3 mt-1"></i>
+                                <span>Competitive salaries and benefits</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle mr-3 mt-1"></i>
+                                <span>Continuous training and certification</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle mr-3 mt-1"></i>
+                                <span>Modern equipment and vehicles</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle mr-3 mt-1"></i>
+                                <span>Supportive team environment</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle mr-3 mt-1"></i>
+                                <span>Opportunities for advancement</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="md:w-1/2 p-8">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-6">Current Openings</h3>
+                        
+                        <div class="space-y-6">
+                            <!-- Job 1 -->
+                            <div class="border-b border-gray-200 pb-6">
+                                <h4 class="font-bold text-lg text-gray-800 mb-2">Recovery Truck Driver</h4>
+                                <p class="text-gray-600 mb-3">Amman, Jordan • Full-time</p>
+                                <p class="text-gray-700 mb-4">We're seeking experienced recovery truck drivers with knowledge of vehicle recovery techniques and excellent customer service skills.</p>
+                                <a href="careers.html" class="text-blue-600 font-medium inline-flex items-center">
+                                    Apply Now <i class="fas fa-arrow-right ml-2"></i>
+                                </a>
+                            </div>
+                            
+                            <!-- Job 2 -->
+                            <div class="border-b border-gray-200 pb-6">
+                                <h4 class="font-bold text-lg text-gray-800 mb-2">Roadside Assistance Technician</h4>
+                                <p class="text-gray-600 mb-3">Multiple Locations • Full-time</p>
+                                <p class="text-gray-700 mb-4">Join our team of mobile technicians providing jump starts, tire changes, lockout services, and minor mechanical repairs.</p>
+                              <a href="careers.html" class="text-blue-600 font-medium inline-flex items-center">
+                                    Apply Now <i class="fas fa-arrow-right ml-2"></i>
+                                </a>
+                            </div>
+                            
+                            <!-- Job 3 -->
+                            <div>
+                                <h4 class="font-bold text-lg text-gray-800 mb-2">Customer Service Representative</h4>
+                                <p class="text-gray-600 mb-3">Amman, Jordan • Full-time</p>
+                                <p class="text-gray-700 mb-4">We need friendly, organized individuals to handle customer calls, dispatch technicians, and provide excellent service.</p>
+                                <a href="careers.html" class="text-blue-600 font-medium inline-flex items-center">
+                                    Apply Now <i class="fas fa-arrow-right ml-2"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <p class="text-gray-700 mb-6">Don't see your perfect role? We're always looking for talented individuals.</p>
+                <a href="#contact" class="inline-block bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 rounded-md font-medium text-lg transition duration-300">
+                    Contact Our HR Team
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Us Section -->
+    <section id="contact" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Contact Us</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Get in touch with our team for assistance or inquiries</p>
+                <div class="w-20 h-1 bg-blue-600 mx-auto mt-4"></div>
+            </div>
+            
+            <div class="flex flex-col md:flex-row">
+                <div class="md:w-1/2 mb-8 md:mb-0 md:pr-8">
+                    <div class="bg-gray-50 p-8 rounded-lg shadow-md h-full">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-6">Contact Information</h3>
+                        
+                        <div class="space-y-6">
+                            <div class="flex items-start">
+                                <div class="bg-blue-100 p-3 rounded-full mr-4">
+                                    <i class="fas fa-map-marker-alt text-blue-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-gray-800 mb-1">Headquarters</h4>
+                                    <p class="text-gray-600">123 Recovery Street, Amman, Jordan</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="bg-blue-100 p-3 rounded-full mr-4">
+                                    <i class="fas fa-phone-alt text-blue-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-gray-800 mb-1">Emergency Hotline</h4>
+                                    <p class="text-gray-600">+962 79 000 0000 (24/7)</p>
+                                    <p class="text-gray-600">+962 6 000 0000 (Office)</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="bg-blue-100 p-3 rounded-full mr-4">
+                                    <i class="fas fa-envelope text-blue-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-gray-800 mb-1">Email</h4>
+                                    <p class="text-gray-600">emergency@jordanroadrescue.com</p>
+                                    <p class="text-gray-600">info@jordanroadrescue.com</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="bg-blue-100 p-3 rounded-full mr-4">
+                                    <i class="fas fa-clock text-blue-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-gray-800 mb-1">Operating Hours</h4>
+                                    <p class="text-gray-600">Emergency Services: 24/7</p>
+                                    <p class="text-gray-600">Office Hours: Sun-Thu 8:00 AM - 5:00 PM</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-8">
+                            <h4 class="font-bold text-gray-800 mb-4">Follow Us</h4>
+                            <div class="flex space-x-4">
+                                <a href="#" class="bg-blue-100 w-10 h-10 rounded-full flex items-center justify-center text-blue-600 hover:bg-blue-600 hover:text-white transition duration-300">
+                                    <i class="fab fa-facebook-f"></i>
+                                </a>
+                                <a href="#" class="bg-blue-100 w-10 h-10 rounded-full flex items-center justify-center text-blue-600 hover:bg-blue-600 hover:text-white transition duration-300">
+                                    <i class="fab fa-twitter"></i>
+                                </a>
+                                <a href="#" class="bg-blue-100 w-10 h-10 rounded-full flex items-center justify-center text-blue-600 hover:bg-blue-600 hover:text-white transition duration-300">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                                <a href="#" class="bg-blue-100 w-10 h-10 rounded-full flex items-center justify-center text-blue-600 hover:bg-blue-600 hover:text-white transition duration-300">
+                                    <i class="fab fa-linkedin-in"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="md:w-1/2">
+                    <div class="bg-gray-50 p-8 rounded-lg shadow-md h-full">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-6">Send Us a Message</h3>
+                        
+<form action="submit_message.php" method="POST">
+  <!-- Hidden Settings -->
+  <input type="hidden" name="_captcha" value="false">
+  <input type="hidden" name="_next" value="https://yourwebsite.com/thank-you.html">
+  <input type="hidden" name="_subject" value="New Contact Form Submission">
+
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+    <div>
+      <label for="name" class="block text-gray-700 font-medium mb-2">Full Name</label>
+      <input type="text" name="name" id="name" required class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 contact-input" placeholder="Your Name">
+    </div>
+    <div>
+      <label for="email" class="block text-gray-700 font-medium mb-2">Email Address</label>
+      <input type="email" name="email" id="email" required class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 contact-input" placeholder="your@email.com">
+    </div>
+  </div>
+
+  <div class="mb-6">
+    <label for="phone" class="block text-gray-700 font-medium mb-2">Phone Number</label>
+    <input type="tel" name="phone" id="phone" required class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 contact-input" placeholder="+962 XX XXX XXXX">
+  </div>
+
+  <div class="mb-6">
+    <label for="subject" class="block text-gray-700 font-medium mb-2">Subject</label>
+    <select name="subject" id="subject" required class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 contact-input">
+      <option value="">Select a subject</option>
+      <option value="emergency">Emergency Assistance</option>
+      <option value="service">Service Inquiry</option>
+      <option value="corporate">Corporate Services</option>
+      <option value="careers">Careers</option>
+      <option value="feedback">Feedback</option>
+      <option value="other">Other</option>
+    </select>
+  </div>
+
+  <div class="mb-6">
+    <label for="message" class="block text-gray-700 font-medium mb-2">Message</label>
+    <textarea name="message" id="message" rows="5" required class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 contact-input" placeholder="Your message..."></textarea>
+  </div>
+
+  <button type="submit" class="w-full bg-blue-600 hover:bg-blue-700 text-white py-3 rounded-md font-medium text-lg transition duration-300">
+    Send Message
+  </button>
+</form>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-12 bg-blue-600 text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-2xl md:text-3xl font-bold mb-6">Need Immediate Assistance?</h2>
+            <p class="text-xl mb-8 max-w-2xl mx-auto">Our emergency response team is available 24/7 to help you on Jordan's roads</p>
+            <a href="tel:+962 79 833 7194" class="inline-block bg-white hover:bg-gray-100 text-blue-600 px-8 py-3 rounded-md font-bold text-lg transition duration-300">
+                <i class="fas fa-phone-alt mr-2"></i> Call Now: +962 79 833 7194
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-car-crash text-blue-400 text-2xl mr-2"></i>
+                        <span class="text-xl font-bold">Jordan Road Rescue</span>
+                    </div>
+                    <p class="text-gray-400 mb-4">Your trusted partner for vehicle recovery and roadside assistance across Jordan.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-bold mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#about" class="text-gray-400 hover:text-white transition duration-300">About Us</a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-white transition duration-300">Services</a></li>
+                        <li><a href="#clients" class="text-gray-400 hover:text-white transition duration-300">Clients</a></li>
+                        <li><a href="#careers" class="text-gray-400 hover:text-white transition duration-300">Careers</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-white transition duration-300">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-bold mb-4">Services</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#services" class="text-gray-400 hover:text-white transition duration-300">Vehicle Recovery</a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-white transition duration-300">Jump Start Service</a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-white transition duration-300">Fuel Delivery</a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-white transition duration-300">Tire Change</a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-white transition duration-300">Lockout Service</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+    <h3 class="text-lg font-bold mb-4">Newsletter</h3>
+    <p class="text-gray-400 mb-4">Subscribe to our newsletter for updates and tips.</p>
+    <form id="newsletterForm" class="flex">
+        <input type="email" placeholder="Your email" class="px-4 py-2 rounded-l-md focus:outline-none text-gray-900 w-full" required>
+        <button type="submit" class="bg-blue-600 hover:bg-blue-700 px-4 py-2 rounded-r-md">
+            <i class="fas fa-paper-plane"></i>
+        </button>
+    </form>
+</div>
+
+<!-- Toast -->
+<div id="toast" class="hidden fixed bottom-5 right-5 bg-green-600 text-white px-4 py-2 rounded-lg shadow-lg">
+    ✅ Your email has been added to our directory!
+</div>
+
+<script>
+document.getElementById("newsletterForm").addEventListener("submit", function(e) {
+    e.preventDefault(); // prevent page reload
+
+    let toast = document.getElementById("toast");
+
+    // Show toast
+    toast.classList.remove("hidden");
+    
+    // Hide after 3 seconds
+    setTimeout(() => {
+        toast.classList.add("hidden");
+    }, 5000);
+
+    // Clear input field
+    this.reset();
+});
+</script>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400 mb-4 md:mb-0">© 2025 Jordan Road Rescue. All rights reserved.</p>
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-white transition duration-300">Privacy Policy</a>
+                    <a href="#" class="text-gray-400 hover:text-white transition duration-300">Terms of Service</a>
+                    <a href="#" class="text-gray-400 hover:text-white transition duration-300">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Login Modal -->
+    <div class="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50 hidden" id="loginModal">
+        <div class="bg-white rounded-lg shadow-xl w-full max-w-md">
+            <div class="p-6">
+                <div class="flex justify-between items-center mb-6">
+                    <h3 class="text-2xl font-bold text-gray-800">Login to Your Account</h3>
+                    <button id="closeLoginModal" class="text-gray-500 hover:text-gray-700">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                
+                <form>
+                    <div class="mb-4">
+                        <label for="loginEmail" class="block text-gray-700 font-medium mb-2">Email Address</label>
+                        <input type="email" id="loginEmail" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="your@email.com">
+                    </div>
+                    
+                    <div class="mb-6">
+                        <label for="loginPassword" class="block text-gray-700 font-medium mb-2">Password</label>
+                        <input type="password" id="loginPassword" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="••••••••">
+                    </div>
+                    
+                    <div class="flex items-center justify-between mb-6">
+                        <div class="flex items-center">
+                            <input type="checkbox" id="rememberMe" class="h-4 w-4 text-blue-600 focus:ring-blue-500 border-gray-300 rounded">
+                            <label for="rememberMe" class="ml-2 block text-gray-700">Remember me</label>
+                        </div>
+                        <a href="#" class="text-blue-600 hover:text-blue-800 text-sm">Forgot password?</a>
+                    </div>
+                    
+                    <button type="submit" class="w-full bg-blue-600 hover:bg-blue-700 text-white py-2 rounded-md font-medium">
+                        Login
+                    </button>
+                </form>
+                
+                <div class="mt-6 text-center">
+                    <p class="text-gray-600">Don't have an account? <a href="#" class="text-blue-600 hover:text-blue-800 font-medium">Sign up</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Signup Modal -->
+    <div class="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50 hidden" id="signupModal">
+        <div class="bg-white rounded-lg shadow-xl w-full max-w-md">
+            <div class="p-6">
+                <div class="flex justify-between items-center mb-6">
+                    <h3 class="text-2xl font-bold text-gray-800">Create Your Account</h3>
+                    <button id="closeSignupModal" class="text-gray-500 hover:text-gray-700">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                
+                <form>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+                        <div>
+                            <label for="firstName" class="block text-gray-700 font-medium mb-2">First Name</label>
+                            <input type="text" id="firstName" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="John">
+                        </div>
+                        <div>
+                            <label for="lastName" class="block text-gray-700 font-medium mb-2">Last Name</label>
+                            <input type="text" id="lastName" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Doe">
+                        </div>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <label for="signupEmail" class="block text-gray-700 font-medium mb-2">Email Address</label>
+                        <input type="email" id="signupEmail" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="your@email.com">
+                    </div>
+                    
+                    <div class="mb-4">
+                        <label for="signupPhone" class="block text-gray-700 font-medium mb-2">Phone Number</label>
+                        <input type="tel" id="signupPhone" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="+962 XX XXX XXXX">
+                    </div>
+                    
+                    <div class="mb-6">
+                        <label for="signupPassword" class="block text-gray-700 font-medium mb-2">Password</label>
+                        <input type="password" id="signupPassword" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="••••••••">
+                    </div>
+                    
+                    <div class="mb-6">
+                        <label for="confirmPassword" class="block text-gray-700 font-medium mb-2">Confirm Password</label>
+                        <input type="password" id="confirmPassword" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="••••••••">
+                    </div>
+                    
+                    <div class="flex items-center mb-6">
+                        <input type="checkbox" id="agreeTerms" class="h-4 w-4 text-blue-600 focus:ring-blue-500 border-gray-300 rounded">
+                        <label for="agreeTerms" class="ml-2 block text-gray-700">I agree to the <a href="#" class="text-blue-600 hover:text-blue-800">Terms of Service</a> and <a href="#" class="text-blue-600 hover:text-blue-800">Privacy Policy</a></label>
+                    </div>
+                    
+                    <button type="submit" class="w-full bg-blue-600 hover:bg-blue-700 text-white py-2 rounded-md font-medium">
+                        Create Account
+                    </button>
+                </form>
+                
+                <div class="mt-6 text-center">
+                    <p class="text-gray-600">Already have an account? <a href="#" class="text-blue-600 hover:text-blue-800 font-medium">Log in</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuButton = document.querySelector('button.md\\:hidden');
+        const mobileMenu = document.getElementById('mobileMenu');
+        
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        
+        // Login modal
+        const loginModal = document.getElementById('loginModal');
+        const closeLoginModal = document.getElementById('closeLoginModal');
+        
+        document.querySelector('a[href="#"]:nth-child(6)').addEventListener('click', (e) => {
+            e.preventDefault();
+            loginModal.classList.remove('hidden');
+        });
+        
+        closeLoginModal.addEventListener('click', () => {
+            loginModal.classList.add('hidden');
+        });
+        
+        // Signup modal
+        const signupModal = document.getElementById('signupModal');
+        const closeSignupModal = document.getElementById('closeSignupModal');
+        
+        document.querySelector('a[href="#"]:nth-child(7)').addEventListener('click', (e) => {
+            e.preventDefault();
+            signupModal.classList.remove('hidden');
+        });
+        
+        closeSignupModal.addEventListener('click', () => {
+            signupModal.classList.add('hidden');
+        });
+        
+        // Close modals when clicking outside
+        window.addEventListener('click', (e) => {
+            if (e.target === loginModal) {
+                loginModal.classList.add('hidden');
+            }
+            if (e.target === signupModal) {
+                signupModal.classList.add('hidden');
+            }
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    targetElement.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                    
+                    // Close mobile menu if open
+                    if (!mobileMenu.classList.contains('hidden')) {
+                        mobileMenu.classList.add('hidden');
+                    }
+                }
+            });
+        });
+    </script>
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>

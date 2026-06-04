@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Book a Service | Roadside Assistance</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Font Awesome CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+    />
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+    <!-- Header -->
+    <header class="bg-blue-700 text-white p-6 text-center shadow-md">
+        <h1 class="text-3xl font-bold">Book Roadside Assistance</h1>
+        <p class="text-md mt-2">Fast, reliable booking for vehicle recovery across Jordan</p>
+    </header>
+
+    <!-- Booking Form -->
+    <main class="max-w-3xl mx-auto mt-10 bg-white shadow-md rounded-lg p-8">
+        <h2 class="text-2xl font-semibold mb-6 text-center">
+            Fill out the form to book a service
+        </h2>
+
+        <form id="bookingForm" class="space-y-6" action="submit_booking.php" method="POST">
+            <!-- Full Name -->
+            <div>
+                <label class="block font-medium mb-1" for="name">Full Name</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  required
+                  class="w-full border border-gray-300 rounded-md px-4 py-2 focus:ring focus:ring-blue-300"
+                  placeholder="John Doe"
+                />
+            </div>
+
+            <!-- Phone Number -->
+            <div>
+                <label class="block font-medium mb-1" for="phone">Phone Number</label>
+                <input
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  required
+                  pattern="\+?[0-9\s\-]{12,12}"
+                  class="w-full border border-gray-300 rounded-md px-4 py-2 focus:ring focus:ring-blue-300"
+                  placeholder="+962 79 000 0000"
+                />
+            </div>
+
+            <!-- Service Type -->
+            <div>
+                <label class="block font-medium mb-1" for="service">Select Service</label>
+                <select
+                  id="service"
+                  name="service"
+                  required
+                  class="w-full border border-gray-300 rounded-md px-4 py-2"
+                >
+                    <option value="" disabled selected>-- Choose a Service --</option>
+                    <option value="vehicle-recovery">Vehicle Recovery</option>
+                    <option value="tire-change">Tire Change</option>
+                    <option value="battery-jumpstart">Battery Jumpstart</option>
+                    <option value="fuel-delivery">Fuel Delivery</option>
+                    <option value="lockout">Lockout Service</option>
+                    <option value="repairs">Minor Mechanical Repairs</option>
+                </select>
+            </div>
+
+            <!-- Vehicle Type -->
+            <div>
+                <label class="block font-medium mb-1" for="vehicle">Vehicle Type</label>
+                <input
+                  type="text"
+                  id="vehicle"
+                  name="vehicle"
+                  required
+                  class="w-full border border-gray-300 rounded-md px-4 py-2"
+                  placeholder="e.g. Toyota Camry"
+                />
+            </div>
+
+            <!-- Pickup Location -->
+            <div>
+                <label class="block font-medium mb-1" for="location">Pickup Location</label>
+                <input
+                  type="text"
+                  id="location"
+                  name="location"
+                  required
+                  class="w-full border border-gray-300 rounded-md px-4 py-2"
+                  placeholder="City or Area in Jordan"
+                />
+            </div>
+
+            <!-- Date and Time -->
+            <div class="flex flex-col md:flex-row gap-4">
+                <div class="flex-1">
+                    <label class="block font-medium mb-1" for="date">Date</label>
+                    <input
+                      type="date"
+                      id="date"
+                      name="date"
+                      required
+                      class="w-full border border-gray-300 rounded-md px-4 py-2"
+                    />
+                </div>
+                <div class="flex-1">
+                    <label class="block font-medium mb-1" for="time">Time</label>
+                    <input
+                      type="time"
+                      id="time"
+                      name="time"
+                      required
+                      class="w-full border border-gray-300 rounded-md px-4 py-2"
+                    />
+                </div>
+            </div>
+
+           <!-- Submit Buttons -->
+<div class="text-center mt-6 flex justify-center gap-4">
+    <button
+      type="submit"
+      class="bg-blue-600 text-white px-6 py-3 rounded-md text-lg font-semibold hover:bg-blue-700 transition duration-300 flex items-center justify-center"
+    >
+        <i class="fas fa-calendar-check mr-2"></i> Confirm Booking
+    </button>
+
+    <a href="index.html" 
+       class="bg-gray-500 text-white px-6 py-3 rounded-md text-lg font-semibold hover:bg-gray-600 transition duration-300 flex items-center justify-center"
+       role="button"
+    >
+       <i class="fas fa-home mr-2"></i> Back to Home
+    </a>
+</div>
+
+        </form>
+    </main>
+
+    <!-- Footer -->
+    <footer class="text-center text-sm text-gray-600 mt-12 mb-4">
+        &copy; 2025 Roadside Jordan. All rights reserved.
+    </footer>
+
+</body>
+</html>
